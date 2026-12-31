@@ -1,9 +1,9 @@
 {
 	"handy/1": {
-		"build": 8,
-		"file": "app1_8.pck",
-		"sha256": "3b30e0a47557f29822f49eede98aea286a0bf16bfe7273282039368f4d937b22",
-		"sign": "kOiddbXgYmkAdtSQPOIS85KudQbO1hwmINpGySw2du5up8EGpm7WlN1npFd9pHbvGsXaUNZGLsg3V+aLuBsrmWSHMXwWwgG/CSJaxvMwP9Md8NTd9CsDxJewrRlWtAqHGYIOlKxt/MzeLMp0gxBWvUqlbqGKTYlH5wS+aV3FqoEMJJTm6bI+nQYgT3MBMEmJTtc/C3mc9cSFfCa+g2p0entwaubgMp37Hju2P2IutlLcZVNFXqUq86+IhekgAi7PQBBAbzIaJgWgn+fevsM00vNGa9tWgy5Icb35za5v6PyTm6noK6L8HuWpzg7ziLcwUKFZaUWbf61C1agnXvBihPrrI9VfoIG2YwCDQ4YqWC+pGiNmsOiTKB/atBO0hbEo0ilEueAK9epCVQR9ptkyr3G20hL6ZX6VkfmNiOdcZPiifods71XzGAjg+mMJ4GuT0F8waLOapkHS133XwmVOmxcW5Wfb1sscxrcIN5iRAhBaLY/gunR8e5EPeUU8c2VX",
-		"size": 2111356
+		"build": 9,
+		"file": "app1_9.pck",
+		"sha256": "ca57bfd32986f3e7ccccdb2f15cc115e575695138b4816231641ab624a3b132b",
+		"sign": "lKwcyWWAjben6tvS6O29gzXa5whe22+pbt7dGJQctSmV5LMsyUkO3cBzJwMAl6p5Wb7GjdcsacAAf6HUmt7P5GG2FoCtHZgTxU/SwDvv6En79S6f3gH+l424Ovat2z1nzC6QHKcJhxLA8OVCkiZnEJcurs0MR0qixzraxZxKV/+VjzcoDFUZP5tYlvVYTUqTZBsCHWsbhCaEyBXvAPKkol20JBpyJaVF2TRBGWHUDDoT3iPUj6nRJP5q1qRHFPT7LKzLD3JSiEuAWW2Zf5QBdwq+GbQK11e4rQRp1MfkU6AQGm5bUQfP3omuhY6+7/GIgHyykLGj9TgGfIy9yZ+CdVZMltmNl2CEzZEsC7TlxS4vkvMldIA3yr2VOhMzcwqgE/sHIboTR160x/kXcKTDjwvbN1bmfmPtstySPSsuhbK+p03cRJxKRGjrERwxsBkBL7nl8UbX0oBCiENNViux//ZnJs+98WvdgJGaxuLvRjGZxHU1iDnJhacfTPU0f+85",
+		"size": 2318780
 	}
 }
